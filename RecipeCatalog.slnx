@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RecipeCatalog.Data/RecipeCatalog.Data.csproj" />
+  <Project Path="RecipeCatalog.Logic/RecipeCatalog.Logic.csproj" />
+  <Project Path="RecipeCatalog/RecipeCatalog.csproj" />
+</Solution>
